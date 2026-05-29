@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css cơ bản</title>
+    <link rel="stylesheet" href="style.css" />
+    
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <div class="logo">
+                <img src="img.png" alt="">
+
+
+            </div>
+            <div class="search">
+                <form>
+                    <input placeholder="Nhap de tim kiem">
+                </form>
+            </div>
+            <div class="user">
+                <span>Phan Huy Dat</span>
+                <img class="avata" src="avata.png" alt="">
+            </div>
+        </header>
+        <nav>
+            <img src="menu.png" id="icon-menu">
+            <ul class="menu"id="menu">
+                <li><a href="#">Trang chu</a></li>
+
+
+                <li><a href="#">Gioi Thieu</a>
+                    <ul class="sub-menu">
+                        <li><a href="#">Lịch sử</a></li>
+                        <li><a href="#">Sứ mệnh</a></li>
+                        <li><a href="#"> Tầm nhìn</a></li>
+                    </ul>
+                </li>
+
+
+                <li><a href="#">San pham</a>
+                    <ul class="sub-menu">
+                        <li><a href="#laptop">Máy tính</a></li>
+                        <li><a href="#mobie">Điện thoại</a></li>
+                        <li><a href="#"> Phụ kiện</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Lien He</a></li>
+            </ul>
+        </nav>
+
+        <script>
+            const button = document.getElementById('icon-menu')
+            const menu = document.getElementById('menu')
+            button.addEventListener('click', function() {
+                menu.classList.toggle("show")
+            })
+        </script>
+        <section>
+            <img src="tải xuống.jpg" alt="">
+            <div class="title">
+                <h2>Bình Minh lên</h2>
+            </div>
+
+        </section>
+
+
+            <h2 class="chapter">Tin tức mới</h2>
+            <article>
+                 <div class="product">
+                <img src="#" alt="ảnh sản phẩm">
+                <div class="info">
+                    <p>Tên sản phẩm</p>
+                    <p>Tên sản phẩm</p>
+                     <p>1 ngày trước</p>
+                   
+                </div>
+                </div>
+            </article>
+
+
+        <h2 class="chapter" id="laptop">Máy tính</h2>
+
+        <main>
+            <div class="product">
+                <img src="./laptop.webp" alt="ảnh sản phẩm">
+                <div class="info">
+                    <p>Tên sản phẩm</p>
+                    <p>Cấu hình cơ bản</p>
+                    <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+
+        </main>
+
+        <h2 class="chapter" id="mobie">Điện thoại</h2>
+
+        <main>
+            <div class="product">
+                <img src="./laptop.webp" alt="ảnh sản phẩm">
+                <div class="info">
+                    <p>Tên sản phẩm</p>
+                    <p>Cấu hình cơ bản</p>
+                    <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="./laptop.webp" alt="ảnh sản phẩm">
+                    <div class="info">
+                        <p>Tên sản phẩm</p>
+                        <p>Cấu hình cơ bản</p>
+                        <p>Gía: <span class="old-price">(14.000.000)</span>12.500.000 VNĐ</p>
+                    </div>
+                </div>
+        </main>
+
+       
+        <footer>footer</footer>
+    </div>
+</body>
+
+</html>
